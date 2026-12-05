@@ -1,0 +1,21 @@
+{
+  "repo": "alias-autostudio-2026-design-full-setup",
+  "product": "Alias AutoStudio 2026 Design Full",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "alias-autostudio-2026-design-full",
+    "alias-autostudio-2026-design-full-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Alias AutoStudio 2026 Design Full Setup"
+}
